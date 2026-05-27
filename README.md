@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Aman Patel 👋
 
-<!--
-**ampatel1229/ampatel1229** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science & Data Science student at Purdue University, with a minor in Finance.  
+I'm interested in quantitative finance, AI, analytics, and building data-driven applications that turn complex information into useful insights.
 
-Here are some ideas to get you started:
+## What I'm Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏎️ **Formula 1 Analytics Dashboard** — compares driver performance across seasons using interactive data visualizations  
+- ⚽ **Soccer Scout Analysis AI Tool** — uses data and AI to help analyze players, compare performance, and support scouting insights  
+- 💻 **Personal Portfolio Website** — building a site to showcase my projects, experience, and interests beyond my resume  
+
+## Tools & Technologies
+
+**Languages:** Python, Java, C++, SQL, JavaScript, HTML/CSS  
+**Data & Analytics:** Pandas, NumPy, Plotly, Streamlit  
+**Backend/Apps:** FastAPI, Flask, SQLite  
+**Interests:** Quant Finance, AI, Data Science, Sports Analytics, Financial Technology  
+
+## Reach Me
+
+📧 Email: ampatel1229@gmail.com  
+🔗 LinkedIn: www.linkedin.com/in/amanpatel29  
+💻 GitHub: github.com/ampatel1229
